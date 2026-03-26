@@ -22,4 +22,4 @@ The platform includes secure authentication, real-time transactions, and scalabl
 
 ---
 
-The app will be running at:https://cart-rush.base44.app
+
